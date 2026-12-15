@@ -7,8 +7,8 @@
     <style>
         body {
             font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
+            margin: 20px;
+            padding: 20px;
         }
         div {
             text-align: center;
@@ -38,9 +38,8 @@
             background-color: #4CAF50;
             color: white;
             padding: 10px 20px;
-            border: none;
+            border: 1px solid #4CAF50;
             border-radius: 4px;
-            cursor: pointer;
         }
         button:hover {
             background-color: #45a049;
@@ -49,13 +48,13 @@
 </head>
 <body>
     <div>
-        <form action="hienthi.php" method="post">
+        <form action="ketqua.php" method="post">
         <h1>THÔNG BÁO</h1>
         <label for="input">Message: </label>
         <input type="text" id="input" name="name" required>
         <button type="submit">OK</button>
     </form>
-</div>
+    </div>
 
 </body>
 </html>

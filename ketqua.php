@@ -11,7 +11,5 @@
             exit;
         }
         $notification->sendNotification($message);
-
-
     }
 ?>
