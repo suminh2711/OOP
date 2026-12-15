@@ -48,13 +48,13 @@
 </head>
 <body>
     <div>
-        <form action="ketqua.php" method="post">
+        <form action="keyqua.php" method="post">
         <h1>THÔNG BÁO</h1>
         <label for="input">Message: </label>
         <input type="text" id="input" name="name" required>
         <button type="submit">OK</button>
     </form>
-    </div>
+</div>
 
 </body>
 </html>
